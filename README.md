@@ -16,3 +16,10 @@ float=c
 8
 1
 :.1f definē lai aiz komata liek vienu skaitli
+
+## Skaitļu duelītis
+# 26.py var palaist ar komandu: "python uzdevumi/26py"
+# spēlētājs ievada varoņa vārdu, uzbrukuma spēku un veiksmes koeficientu.
+# formula: rezultāts= (speks **2) * veiksme // 2"
+# savu darba vietu iekārtoju e rganomiski, sēžot ar taisnu muguru un monitoru novietojot acu līmenī
+## Piezīmes
