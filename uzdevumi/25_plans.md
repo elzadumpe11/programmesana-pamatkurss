@@ -23,7 +23,7 @@ starpība- tiek aprēķināta ar formulu.
 Ja starpība ir 0, spēlētās uzvar. Citādi spēlētājs zaudē
 
 Mazi skaitļi:
-starpība= abs (1-2)=1
+starpība= abs (2-1)=1
 Vidēji skaitļi:
 starpība=abs(5-5)=0
 Lieli skaitļi:
