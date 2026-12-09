@@ -23,3 +23,7 @@ float=c
 - formula: rezultāts= (speks **2) * veiksme // 2"
 - savu darba vietu iekārtoju e rganomiski, sēžot ar taisnu muguru un monitoru novietojot acu līmenī
 ## Piezīmes
+### 3.1 Zarošanās
+* **Zaru (branch) nozīme:** Zarošanās ļauj izstrādāt jaunas funkcijas vai labot kļūdas izolēti, neietekmējot galveno (`main`) koda versiju.
+* **Droša darba plūsma:** Ja strādā pie jauna zara, izmaiņas tiek apvienotas (`merge`) ar `main` tikai tad, kad tās ir pārbaudītas un darbojas korekti.
+* **Komandas darbs:** Vairāki izstrādātāji var vienlaicīgi strādāt pie dažādām projekta daļām katrs savā zarā, izvairoties no tiešiem konfliktiem kodā.
